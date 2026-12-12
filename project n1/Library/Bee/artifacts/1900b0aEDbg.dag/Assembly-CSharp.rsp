@@ -370,6 +370,8 @@
 -analyzer:"C:/Program Files/Unity/Hub/Editor/2022.3.51f1/Editor/Data/Tools/Unity.SourceGenerators/Unity.SourceGenerators.dll"
 "Assets/armata_spawn.cs"
 "Assets/NewBehaviourScript.cs"
+"Assets/Scenes/car.cs"
+"Assets/Scenes/wheel.cs"
 "Assets/zad2.cs"
 "Assets/zad2wyklad.cs"
 "Assets/zad3wyklad.cs"
