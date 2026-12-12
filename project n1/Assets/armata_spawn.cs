@@ -12,7 +12,7 @@ public class armata_spawn : MonoBehaviour
     public float rotateSpeed = 10;
 
     public float maxForce = 20;
-    [SerializeField] private float force;
+    [SerializeField] private float force = 0;
     public float loadingSpeed = 5;
 
 
@@ -30,6 +30,7 @@ public class armata_spawn : MonoBehaviour
             {
                 force += Time.deltaTime * loadingSpeed;
             }
+
         }
 
         fill.color = gradient.Evaluate(force / maxForce);
@@ -38,7 +39,7 @@ public class armata_spawn : MonoBehaviour
         {
             GameObject spawn = Instantiate(bullet, shootPoint.position, shootPoint.rotation, null);
             Rigidbody2D spawnedRB = spawn.GetComponent<Rigidbody2D>();
-            spawnedRB.AddForce(transform.up.normalized * shootSpeed, ForceMode2D.Impulse);
+            spawnedRB.AddForce(transform.up.normalized * shootSpeed * force, ForceMode2D.Impulse);
 
             force = 0;
         }
